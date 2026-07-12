@@ -1,0 +1,13 @@
+src/
+ ├── model/
+ │    ├── Livro.java
+ │    └── LivroDAO.java
+ ├── controller/
+ │    ├── LivroServlet.java
+ │    └── LivroBean.java        (managed bean JSF)
+webapp/
+ ├── view/
+ │    ├── listar.jsp
+ │    └── cadastrar.xhtml       (interface JSF)
+ └── WEB-INF/
+      └── faces-config.xml
